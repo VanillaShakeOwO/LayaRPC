@@ -26,7 +26,7 @@ static void KCSet(NSString *account, NSString *value) {
         (__bridge id)kSecAttrAccount: account
     };
     SecItemDelete((__bridge CFDictionaryRef)base);
-    NSString *clean = [[value ?: @""] stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]];
+    NSString *clean = [(value ?: @"") stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]];
     if (!clean.length) return;
     NSMutableDictionary *add = [base mutableCopy];
     add[(__bridge id)kSecValueData] = [clean dataUsingEncoding:NSUTF8StringEncoding];
