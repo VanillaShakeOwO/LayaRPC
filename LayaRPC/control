@@ -1,0 +1,8 @@
+Package: com.example.layarpc
+Name: LayaRPC
+Version: 0.1
+Architecture: iphoneos-arm
+Description: Discord presence for Laya
+Maintainer: me
+Author: me
+Section: Tweaks
